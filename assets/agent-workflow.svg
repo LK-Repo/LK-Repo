@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#06b6d4"/><stop offset=".55" stop-color="#3b82f6"/><stop offset="1" stop-color="#a855f7"/></linearGradient></defs>
+<rect width="1200" height="250" rx="24" fill="#08152d"/>
+<g stroke="url(#g)" stroke-width="4" fill="none"><path d="M190 125H275M415 125H500M640 125H725M865 125H950"/></g>
+<g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+<g><rect x="35" y="65" width="155" height="120" rx="18" fill="#102d58" stroke="#22d3ee" stroke-width="2"/><text x="112" y="111" fill="#7dd3fc" font-size="24">USER</text><text x="112" y="145" fill="#e2e8f0" font-size="16">Question / Task</text></g>
+<g><rect x="275" y="65" width="140" height="120" rx="18" fill="#102d58" stroke="#38bdf8" stroke-width="2"/><text x="345" y="111" fill="#7dd3fc" font-size="21">HUB</text><text x="345" y="145" fill="#e2e8f0" font-size="16">Orchestrator</text></g>
+<g><rect x="500" y="65" width="140" height="120" rx="18" fill="#202052" stroke="#a78bfa" stroke-width="2"/><text x="570" y="111" fill="#c4b5fd" font-size="21">AGENTS</text><text x="570" y="145" fill="#e2e8f0" font-size="16">RAG / Tools</text></g>
+<g><rect x="725" y="65" width="140" height="120" rx="18" fill="#102d58" stroke="#38bdf8" stroke-width="2"/><text x="795" y="111" fill="#7dd3fc" font-size="21">CHECKS</text><text x="795" y="145" fill="#e2e8f0" font-size="16">Guardrails</text></g>
+<g><rect x="950" y="65" width="215" height="120" rx="18" fill="#123b48" stroke="#2dd4bf" stroke-width="2"/><text x="1057" y="111" fill="#5eead4" font-size="21">RESPONSE</text><text x="1057" y="145" fill="#e2e8f0" font-size="16">Evidence / Result</text></g>
+</g></svg>

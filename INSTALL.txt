@@ -1,0 +1,18 @@
+LK-Repo GitHub Profile Starter
+================================
+
+1. Open https://github.com/LK-Repo
+2. Open the repository named LK-Repo (the special profile repository).
+3. Download this ZIP and extract it.
+4. Upload README.md, assets/, and projects/ into the ROOT of that repository.
+5. Commit the changes.
+6. Refresh https://github.com/LK-Repo
+
+IMPORTANT
+- Keep the folder names exactly as shown.
+- This is a GitHub README design, not a hosted interactive React website.
+- GitHub README does not execute JavaScript or live 3D scenes.
+- The architecture diagram is a conceptual illustration.
+- GitHub stats cards load from third-party services and may occasionally be unavailable.
+- Review the project descriptions and add links to the exact repositories before publishing.
+- No invented repository names, live agent states, or unverified statistics are included.
