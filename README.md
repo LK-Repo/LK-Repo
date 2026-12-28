@@ -6,10 +6,11 @@
 
 **Build · Automate · Innovate**
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-3D_Site-6366F1?style=for-the-badge)](https://lk-repo.github.io/portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-LK--Repo-181717?style=for-the-badge&logo=github)](https://github.com/LK-Repo)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/lakshmanan-ragunathan/)
 
-<img src="assets/hero-banner.svg" alt="LK-Repo AI and DevOps modular architecture banner" width="100%"/>
+<img src="assets/agentic-ai.gif" alt="Agentic AI animated banner" width="100%"/>
 
 </div>
 
@@ -135,7 +136,7 @@ The architecture illustration below is a **conceptual learning and design view**
 LK-Repo/
 ├── README.md
 ├── assets/
-│   ├── hero-banner.svg
+│   ├── agentic-ai.gif
 │   └── agent-workflow.svg
 └── projects/
     ├── glue-assist.md
