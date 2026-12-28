@@ -125,16 +125,9 @@ The architecture illustration below is a **conceptual learning and design view**
 
 ---
 
-## 📊 GitHub Activity
+## ☁️ Cloud & DevOps
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=LK-Repo&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=LK-Repo&hide_border=true&theme=tokyonight" alt="GitHub contribution streak"/>
-
-<img width="80%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LK-Repo&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages"/>
-
-</div>
+<img src="assets/cloud-devops.gif" alt="Animated cloud and DevOps lifecycle" width="100%"/>
 
 ---
 
@@ -145,6 +138,7 @@ LK-Repo/
 ├── README.md
 ├── assets/
 │   ├── agentic-ai.gif
+│   ├── cloud-devops.gif
 │   ├── agent-workflow.gif
 │   ├── glue-assist.gif
 │   ├── noc-assist.gif
