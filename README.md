@@ -35,6 +35,8 @@ I'm an IT infrastructure and automation engineer interested in building practica
 <tr>
 <td width="50%" valign="top">
 
+<img src="assets/glue-assist.gif" alt="glue-assist animation" width="100%"/>
+
 ### 🚀 Featured Work
 
 **Glue Assist — IT Glue RAG Assistant**
@@ -47,6 +49,8 @@ A knowledge assistant concept for retrieving answers from IT documentation with 
 
 </td>
 <td width="50%" valign="top">
+
+<img src="assets/noc-assist.gif" alt="noc-assist animation" width="100%"/>
 
 ### 🛡️ NOC Assist — Offline Alert Intelligence
 
@@ -61,6 +65,8 @@ An AI-assisted workflow concept for investigating device-offline alerts, checkin
 <tr>
 <td width="50%" valign="top">
 
+<img src="assets/devops-labs.gif" alt="devops-labs animation" width="100%"/>
+
 ### ☁️ DevOps & Cloud Labs
 
 Hands-on learning and experiments covering infrastructure as code, containers, Kubernetes and CI/CD.
@@ -71,6 +77,8 @@ Hands-on learning and experiments covering infrastructure as code, containers, K
 
 </td>
 <td width="50%" valign="top">
+
+<img src="assets/automation-api.gif" alt="automation-api animation" width="100%"/>
 
 ### 🧪 Automation & API Experiments
 
@@ -88,7 +96,7 @@ Small practical experiments exploring Python, REST APIs, tool calling and workfl
 
 ## 🧠 Modular Agent Ecosystem
 
-<img src="assets/agent-workflow.svg" alt="Modular agent workflow" width="100%"/>
+<img src="assets/agent-workflow.gif" alt="Modular agent workflow" width="100%"/>
 
 The architecture illustration below is a **conceptual learning and design view**, not a claim that every module is currently deployed.
 
@@ -137,7 +145,11 @@ LK-Repo/
 ├── README.md
 ├── assets/
 │   ├── agentic-ai.gif
-│   └── agent-workflow.svg
+│   ├── agent-workflow.gif
+│   ├── glue-assist.gif
+│   ├── noc-assist.gif
+│   ├── devops-labs.gif
+│   └── automation-api.gif
 └── projects/
     ├── glue-assist.md
     ├── noc-assist.md
