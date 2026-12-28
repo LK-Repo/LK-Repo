@@ -2,7 +2,7 @@
 
 # LK-Repo · Lakshmanan R
 
-### DevOps · Automation · AI Engineering
+### FDE, Devops
 
 **Build · Automate · Innovate**
 
